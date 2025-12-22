@@ -1,0 +1,5 @@
+__project_name__ = """navidrome_mcp"""
+__author__ = """Matthieu Daviaud"""
+__email__ = """matthieu.daviaud@gmail.com"""
+__version__ = """0.1.0"""
+description = """A MCP server for a local Navidrome instance."""
