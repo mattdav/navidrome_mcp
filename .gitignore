@@ -137,6 +137,4 @@ cython_debug/
 uv.lock
 
 # Utility files
-src/youtube_download/data/
-src/youtube_download/log/
-src/youtube_download/config/
+src/navidrome_mcp/config/
